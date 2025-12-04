@@ -1,0 +1,104 @@
+body{
+    margin: 0px;
+    padding: 0px;
+    color: white;
+    background-color: #242931;
+    font-family: "Roboto", sans-serif;
+}
+header{
+    color: white;
+    background-color: #242931;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    height: 40px;
+    height: 8vh;
+    width: 100vw;
+}
+#logo{
+  position: absolute;
+  left: 5vw;
+}
+#logo::first-letter{
+    color: rgb(59, 118, 212);
+    font-size: 20px;
+    font-weight: 600;
+}
+#nav_menu{
+    display:flex;
+    list-style-type: none;
+    gap:5vw;
+    font-size: 12px;
+    font-weight: 300;
+    position: relative;
+    left: 90px;
+}
+.nav_items:hover{
+          color: rgb(81, 143, 224);
+          text-decoration: underline 1px;
+          text-underline-offset: 7px;
+}
+#join_us{
+    height: 25px;
+    width: 80px;
+    position: absolute;
+    right: 5vw;
+    color: white;
+    background-color: rgb(59, 132, 241);
+    border: none;
+    border-radius: 10px;
+}
+main{
+    text-align: center;
+}
+.moto{
+    margin: 0px; padding-top:40px ; font-size: 25px;
+
+}
+.moto::last-letter{
+    color: rgb(109, 132, 152);
+}
+#banner{
+    background-color:#3a404b;
+    height: 250px;
+    height: 37vh;
+    
+}
+#branches{
+   display: flex;
+   justify-content: center;
+    
+}
+#start{
+    padding:3px;
+    color: white;
+    background-color: rgb(45, 118, 228);
+    border: none;
+    border-radius: 7px;
+    height: 30px;
+    width: 160px;
+}
+.branch{
+    font-size: 10px;
+    border: none;
+    margin:1.5vw;
+    border-radius: 10px;
+    height:23vh;
+    width:22vh;
+    background-color:#3a404b;
+}
+.icon{
+    color: rgb(40, 159, 244);
+    font-size: 5vh;
+    font-weight: 300;
+}
+.branch h4{
+    margin-bottom: 0px;
+    font-size: 1.4vh;
+}
+.branch h5{
+    color: whitesmoke;
+    margin: 2px;
+    font-weight:200 ;
+    font-size: 1vh;
+}
